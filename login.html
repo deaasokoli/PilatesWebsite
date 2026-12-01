@@ -2,7 +2,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>FlowPilates - LogIn</title>
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
     <header>
@@ -12,11 +13,39 @@
                 <li><a href="index.html">Kryesore</a></li>
                 <li><a href="classes.html">Klasat</a></li>
                 <li><a href="contact.html">Kontakti</a></li>
-                <li><a href="login.html">Log in</a></li>
+                <li><a href="login.html" class="active">Log in</a></li>
                 <li><a href="register.html">Regjistrimi</a></li>
             </ul>
         </nav>
     </header>
+
+    <main>
+        <section class="form-section">
+            <h2>Hyr ne llogarinë tuaj</h2>
+            <form>
+                <div class="form-group">
+                    <label>Email:</label>
+                    <input type="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Password:</label>
+                    <div class="password-box">
+                        <input type="password" id="loginPassword" minlength="6" maxlength="20" required>
+                        <button type="button" onclick="fshehPasswordin('loginPassword', this)">Shfaq</button>
+                    </div>
+                </div>
+                
+                <button type="submit" class="btn">Hyr</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>2026 FlowPilates Studio. Te gjitha te drejtat e rezervuara.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
     
 </body>
 </html>
