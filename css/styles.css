@@ -64,6 +64,22 @@ nav ul li a.active {
 
 }
 
+.btn, .btn-small {
+    display: inline-block;
+    background-color: #d47a8c;
+    color: #ffffff;
+    padding: 10px 24px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 14px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover, .btn-small:hover {
+    background-color: #be687a;
+}
+
 .form-section {
     max-width: 400px;
     margin: 40px auto;
