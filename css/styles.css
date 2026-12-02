@@ -5,7 +5,7 @@
 }
 
 body {
-    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     background-color: #fcf9f8;
     color: #4a4543;
 }
@@ -45,26 +45,26 @@ nav ul li a.active {
     background-color: #e8a5b3;
 }
 
-.mireseardhje {
+.mireseardhje, .page-header {
     text-align: center;
     padding: 60px 20px;
     background-color: #f9ecef;
 }
 
-.mireseardhje h1 {
+.mireseardhje h1, .page-header h1 {
     text-align: center;
     margin-bottom: 15px;
     columns: #5c4f4d;
 }
 
-.mireseardhje p {
+.mireseardhje p, .page-header p {
     font-size: 16px;
     margin-bottom: 25px;
     color: #7a706d;
 
 }
 
-.btn, .btn-small {
+.btn, .btn-small, .show-btn {
     display: inline-block;
     background-color: #d47a8c;
     color: #ffffff;
@@ -74,6 +74,7 @@ nav ul li a.active {
     font-size: 14px;
     border: none;
     cursor: pointer;
+    font-family: inherit;
 }
 
 .btn:hover, .btn-small:hover {
@@ -112,6 +113,11 @@ nav ul li a.active {
     border: 1px solid #d4ccd0;
     border-radius: 4px;
     font-size: 14px;
+    font-family: inherit;
+}
+
+.contact-form-box {
+    max-width: 600px; /* e kemi shtuar pas form-section per shkak te rendit te prioritetit */
 }
 
 .password-box {
